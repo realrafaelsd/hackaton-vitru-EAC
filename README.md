@@ -1,4 +1,4 @@
-Olá! Este é o repositório do nosso projeto para o Hackathon. Nossa missão aqui é muito clara: **resolver a dor da evasão precoce de alunos no ensino superior a distância (EAD).**
+Olá! Este é o repositório do nosso projeto para o Hackathon. Nossa missão aqui é muito clara: **resolver a dor da evasão de alunos no ensino superior a distância (EAD).**
 
 Sabemos que colocar o aluno na sala de aula virtual é apenas o primeiro passo. O verdadeiro desafio é fazer com que ele permaneça, avance e não desista no meio do caminho. A falta de organização, a perda de ritmo e a sensação de solidão são os maiores vilões que levam ao abandono do curso.
 
