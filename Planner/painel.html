@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Painel de Estudos</title>
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/icons.css">
+<link rel="stylesheet" href="styles/painel.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-user">
+    <div class="header-user-info">
+      <strong>Aluno X</strong>
+      <span>Jornalismo Digital (número da matrícula)</span>
+    </div>
+    <div class="header-avatar"></div>
+    <div class="header-icons">
+      <button class="icon-btn" aria-label="Notificações">🔔<span class="badge">3</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- SIDEBAR (réplica estática da sidebar do index.html) -->
+<nav class="ava-sidebar">
+  <div class="other-tools-menu">
+    <a href="#">
+      <img src="./images/AVA_MENU_TOPO.png" alt="">
+      <span>Acesso à sala virtual</span>
+      <i class="fas fa-chevron-down dropdown-icon"></i>
+    </a>
+  </div>
+  <div class="menu-itens">
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Semestres</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"><i class="fas fa-graduation-cap"></i></div><span>Meu Curso</span></a>
+    <a class="ava-link-menu active" href="./painel.html"><div class="icon"><i class="fas fa-tasks"></i></div><span>Planner</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"><i class="fas fa-briefcase"></i></div><span>Estágio, Emprego e Práticas</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Biblioteca</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Comunicação</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Atendimento</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"><i class="fas fa-dollar-sign"></i></div><span>Financeiro</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Indicação Premiada</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Indica que Vai</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Emissão de Documentos</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Extensão</span></a>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+  <h1 class="page-title">Meu Painel de Estudos</h1>
+  <p class="page-subtitle">Seu plano da semana, organizado a partir do que você nos contou no primeiro acesso.</p>
+
+  <!-- FAIXA DO SONHO / OBJETIVO -->
+  <div class="dream-banner">
+    <span class="dream-mark">”</span>
+    <div class="dream-body">
+      <div class="dream-label">O que te trouxe até aqui</div>
+      <p class="dream-text" id="dreamText">Quero ser a primeira da minha família a se formar e trabalhar numa redação que eu admiro.</p>
+    </div>
+  </div>
+
+  <!-- RESUMO -->
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-value">62%</div>
+      <div class="stat-label">Do curso concluído</div>
+      <div class="stat-bar-track"><div class="stat-bar-fill" style="width:62%"></div></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">3 de 5</div>
+      <div class="stat-label">Atividades da semana concluídas</div>
+      <div class="stat-bar-track"><div class="stat-bar-fill" style="width:60%"></div></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">4h 20min</div>
+      <div class="stat-label">Tempo de estudo esta semana</div>
+      <div class="stat-bar-track"><div class="stat-bar-fill" style="width:75%"></div></div>
+    </div>
+  </div>
+
+  <!-- CARTÃO MOTIVACIONAL (aparece via JS quando há atraso) -->
+  <div class="motivation-card" id="motivationCard">
+    <div class="motivation-icon" id="motivationIcon">💪</div>
+    <div class="motivation-body">
+      <div class="motivation-title" id="motivationTitle">Não desista agora</div>
+      <p class="motivation-text" id="motivationText">
+        Você já concluiu <strong>62%</strong> do curso — isso não se joga fora. Ficar para trás em uma
+        atividade não muda o quanto você já caminhou. Que tal reorganizarmos os próximos dias juntos?
+      </p>
+      <div class="motivation-actions">
+        <button class="btn-primary" type="button">Reorganizar minha semana</button>
+        <button class="btn-ghost" type="button">Ver atividade pendente</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVEGAÇÃO DA SEMANA -->
+  <div class="week-nav">
+    <div class="week-controls">
+      <button type="button" aria-label="Semana anterior">‹</button>
+      <span class="week-label">Semana de 11 a 16 de agosto</span>
+      <button type="button" aria-label="Próxima semana">›</button>
+    </div>
+  </div>
+
+  
+  <!-- GRADE SEMANAL -->
+  <div class="week-grid">
+
+    <div class="day-card">
+      <div class="day-card-head">
+        <span class="day-name">Segunda</span>
+        <span class="day-date">11/08</span>
+      </div>
+      <div class="lesson-item" data-status="green">
+        <span class="status-dot status-green"></span>
+        <div class="lesson-info">
+          <div class="lesson-subject">Inteligência Artificial</div>
+          <div class="lesson-topic">Introdução a modelos de linguagem</div>
+          <div class="lesson-time">30 min</div>
+          <div class="lesson-status-text status-green">Concluída</div>
+        </div>
+      </div>
+      <div class="lesson-item" data-status="green">
+        <span class="status-dot status-green"></span>
+        <div class="lesson-info">
+          <div class="lesson-subject">Banco de Dados</div>
+          <div class="lesson-topic">Modelagem relacional</div>
+          <div class="lesson-time">20 min</div>
+          <div class="lesson-status-text status-green">Concluída</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-card-head">
+        <span class="day-name">Terça</span>
+        <span class="day-date">12/08</span>
+      </div>
+      <div class="day-empty">Nenhum estudo planejado hoje.</div>
+    </div>
+
+    <div class="day-card is-today">
+      <div class="day-card-head">
+        <span class="day-name">Quarta</span>
+        <span class="day-date">13/08</span>
+      </div>
+
+      <div class="lesson-item" data-status="amber">
+        <span class="status-dot status-amber"></span>
+        <div class="lesson-info">
+          <div class="lesson-subject">Inteligência Artificial</div>
+          <div class="lesson-topic">Atividade prática — prompts</div>
+          <div class="lesson-time">20 min</div>
+          <div class="lesson-status-text status-amber">Em andamento</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-card-head">
+        <span class="day-name">Quinta</span>
+        <span class="day-date">14/08</span>
+      </div>
+      <div class="lesson-item" data-status="gray">
+        <span class="status-dot status-gray"></span>
+        <div class="lesson-info">
+          <div class="lesson-subject">Banco de Dados</div>
+          <div class="lesson-topic">Consultas com JOIN</div>
+          <div class="lesson-time">30 min</div>
+          <div class="lesson-status-text" style="color:var(--text-dim)">A fazer</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-card-head">
+        <span class="day-name">Sexta</span>
+        <span class="day-date">15/08</span>
+      </div>
+      <div class="lesson-item" data-status="gray">
+        <span class="status-dot status-gray"></span>
+        <div class="lesson-info">
+          <div class="lesson-subject">Java</div>
+          <div class="lesson-topic">Orientação a objetos — revisão</div>
+          <div class="lesson-time">45 min</div>
+          <div class="lesson-status-text" style="color:var(--text-dim)">A fazer</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-card-head">
+        <span class="day-name">Sábado</span>
+        <span class="day-date">16/08</span>
+      </div>
+      <div class="lesson-item" data-status="gray">
+        <span class="status-dot status-gray"></span>
+        <div class="lesson-info">
+          <div class="lesson-subject">Inteligência Artificial</div>
+          <div class="lesson-topic">Estudo dirigido — capítulo 4</div>
+          <div class="lesson-time">25 min</div>
+          <div class="lesson-status-text" style="color:var(--text-dim)">A fazer</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- LEGENDA -->
+  <div class="status-legend">
+    <div class="legend-item"><span class="status-dot status-green"></span> <strong>Concluída</strong> — feita no prazo</div>
+    <div class="legend-item"><span class="status-dot status-amber"></span> <strong>Em andamento</strong> — dentro do prazo</div>
+    <div class="legend-item"><span class="status-dot status-red"></span> <strong>Atrasada</strong> — precisa de atenção</div>
+    <div class="legend-item"><span class="status-dot status-gray"></span> <strong>A fazer</strong> — ainda não iniciada</div>
+  </div>
+
+  <!-- PROGRESSO GERAL DO CURSO -->
+  <div class="course-progress">
+    <div class="course-progress-head">
+      <span class="cp-title">Progresso geral do curso — Jornalismo Digital</span>
+      <span class="cp-pct">62%</span>
+    </div>
+    <div class="course-progress-bar-track"><div class="course-progress-bar-fill" style="width:62%"></div></div>
+    <p class="course-progress-note">Você já avançou bastante desde o início. Continuar nas próximas semanas te deixa cada vez mais perto do seu objetivo.</p>
+  </div>
+
+</main>
+
+<script src="scripts/painel.js"></script>
+
+</body>
+</html>

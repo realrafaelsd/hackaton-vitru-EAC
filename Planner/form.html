@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primeiro Acesso — Montar Plano de Estudos</title>
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/icons.css">
+<link rel="stylesheet" href="styles/form.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-user">
+    <div class="header-user-info">
+      <strong>Aluno X</strong>
+      <span>Jornalismo Digital (número da matrícula)</span>
+    </div>
+    <div class="header-avatar"></div>
+    <div class="header-icons">
+      <button class="icon-btn" aria-label="Notificações">🔔<span class="badge">3</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- SIDEBAR (réplica estática da sidebar do index.html) -->
+<nav class="ava-sidebar">
+  <div class="other-tools-menu">
+    <a href="#">
+      <img src="./images/AVA_MENU_TOPO.png" alt="">
+      <span>Acesso à sala virtual</span>
+      <i class="fas fa-chevron-down dropdown-icon"></i>
+    </a>
+  </div>
+  <div class="menu-itens">
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Semestres</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"><i class="fas fa-graduation-cap"></i></div><span>Meu Curso</span></a>
+    <a class="ava-link-menu" href="./painel.html"><div class="icon"><i class="fas fa-tasks"></i></div><span>Planner</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"><i class="fas fa-briefcase"></i></div><span>Estágio, Emprego e Práticas</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Biblioteca</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Comunicação</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Atendimento</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"><i class="fas fa-dollar-sign"></i></div><span>Financeiro</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Indicação Premiada</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Indica que Vai</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Emissão de Documentos</span></a>
+    <a class="ava-link-menu" href="./index.html"><div class="icon"></div><span>Extensão</span></a>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+  <h1 class="page-title">Primeiro Acesso — Plano de Estudos</h1>
+  <p class="page-subtitle">Preencha as informações abaixo para montarmos sua agenda de estudos personalizada. Sem certo ou errado — quanto mais honesto, melhor o plano se encaixa na sua rotina.</p>
+
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+  <form id="onboardingForm">
+
+    <!-- SEÇÃO 0 — CADASTRO -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-num">DADOS</span>
+        <span class="section-title">Informações cadastrais</span>
+      </div>
+      <div class="grid">
+        <div class="field">
+          <label>Nome completo <span class="required">*</span></label>
+          <input type="text" name="nome" required placeholder="Como podemos te chamar">
+        </div>
+        <div class="field">
+          <label>E-mail <span class="required">*</span></label>
+          <input type="email" name="email" required placeholder="seuemail@exemplo.com">
+        </div>
+        <div class="field">
+          <label>WhatsApp / Telefone</label>
+          <input type="tel" name="telefone" placeholder="(00) 00000-0000">
+        </div>
+        <div class="field">
+          <label>Data de nascimento</label>
+          <input type="date" name="nascimento">
+        </div>
+        <div class="field full">
+          <label>Curso</label>
+          <input type="text" name="curso" value="Jornalismo Digital" readonly style="opacity:.6">
+        </div>
+      </div>
+    </div>
+
+    <!-- 1 — OBJETIVO -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <span class="section-title">Qual é o seu objetivo com este curso?</span>
+      </div>
+      <div class="field full">
+        <div class="choice-group">
+          <label class="choice"><input type="radio" name="objetivo" value="emprego"><span class="chip"><span class="box"></span>Conseguir meu primeiro emprego</span></label>
+          <label class="choice"><input type="radio" name="objetivo" value="carreira"><span class="chip"><span class="box"></span>Trocar de carreira</span></label>
+          <label class="choice"><input type="radio" name="objetivo" value="crescimento"><span class="chip"><span class="box"></span>Crescer na empresa onde estou</span></label>
+          <label class="choice"><input type="radio" name="objetivo" value="empreender"><span class="chip"><span class="box"></span>Empreender / abrir meu negócio</span></label>
+          <label class="choice"><input type="radio" name="objetivo" value="conhecimento"><span class="chip"><span class="box"></span>Conhecimento pessoal</span></label>
+          <label class="choice"><input type="radio" name="objetivo" value="outro" id="objetivoOutro"><span class="chip"><span class="box"></span>Outro</span></label>
+        </div>
+        <div class="field full conditional" id="objetivoOutroWrap">
+          <label>Qual seria? <span class="required">*</span></label>
+          <textarea name="objetivo_outro" placeholder="Conte com suas palavras qual é o seu objetivo"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 — SONHO -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <span class="section-title">Qual é o seu sonho, ou o que você espera conquistar com a sua graduação?</span>
+      </div>
+      <p class="section-desc">Essa é a resposta que vai aparecer pra você nos momentos difíceis — pode ser bem pessoal.</p>
+      <div class="field full">
+        <textarea name="sonho" placeholder="Ex: quero ser a primeira da minha família a se formar, ou trabalhar numa redação que eu admiro..."></textarea>
+      </div>
+    </div>
+
+    <!-- 3 — TEMPO DISPONÍVEL -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <span class="section-title">Quanto tempo você consegue dedicar aos estudos?</span>
+      </div>
+      <div class="grid">
+        <div class="field">
+          <label>Por dia, nos dias em que estuda</label>
+          <select name="tempo_dia">
+            <option value="">Selecione</option>
+            <option>Até 30 minutos</option>
+            <option>30 min a 1 hora</option>
+            <option>1 a 2 horas</option>
+            <option>2 a 4 horas</option>
+            <option>Mais de 4 horas</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 — MELHORES DIAS/HORÁRIOS -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <span class="section-title">Quais dias e horários normalmente são melhores para você?</span>
+      </div>
+
+      <div class="subgroup-label">Dias da semana</div>
+      <div class="day-grid">
+        <label class="day"><input type="checkbox" name="dia_bom" value="seg"><span class="chip">SEG</span></label>
+        <label class="day"><input type="checkbox" name="dia_bom" value="ter"><span class="chip">TER</span></label>
+        <label class="day"><input type="checkbox" name="dia_bom" value="qua"><span class="chip">QUA</span></label>
+        <label class="day"><input type="checkbox" name="dia_bom" value="qui"><span class="chip">QUI</span></label>
+        <label class="day"><input type="checkbox" name="dia_bom" value="sex"><span class="chip">SEX</span></label>
+        <label class="day"><input type="checkbox" name="dia_bom" value="sab"><span class="chip">SÁB</span></label>
+        <label class="day"><input type="checkbox" name="dia_bom" value="dom"><span class="chip">DOM</span></label>
+      </div>
+
+      <div class="subgroup-label">Período do dia</div>
+      <div class="choice-group">
+        <label class="choice"><input type="checkbox" name="periodo_bom" value="manha"><span class="chip"><span class="box"></span>Manhã</span></label>
+        <label class="choice"><input type="checkbox" name="periodo_bom" value="tarde"><span class="chip"><span class="box"></span>Tarde</span></label>
+        <label class="choice"><input type="checkbox" name="periodo_bom" value="noite"><span class="chip"><span class="box"></span>Noite</span></label>
+        <label class="choice"><input type="checkbox" name="periodo_bom" value="madrugada"><span class="chip"><span class="box"></span>Madrugada</span></label>
+      </div>
+    </div>
+
+    <!-- 5 — CURTAS OU LONGAS -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <span class="section-title">Você prefere estudar em sessões curtas ou períodos mais longos?</span>
+      </div>
+      <div class="field full">
+        <div class="choice-group stack">
+          <label class="choice"><input type="radio" name="duracao_sessao" value="curta"><span class="chip"><span class="box"></span>Sessões curtas e frequentes (15–30 min, várias vezes ao dia)</span></label>
+          <label class="choice"><input type="radio" name="duracao_sessao" value="media"><span class="chip"><span class="box"></span>Blocos médios (30–60 min, uma ou duas vezes ao dia)</span></label>
+          <label class="choice"><input type="radio" name="duracao_sessao" value="longa"><span class="chip"><span class="box"></span>Períodos longos e concentrados (1h ou mais, poucas vezes por semana)</span></label>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 — INDISPONIBILIDADE -->
+    <div class="section">
+      <div class="section-head">
+        <span class="section-num">06</span>
+        <span class="section-title">Existe algum dia ou período em que você sabe que não conseguirá estudar?</span>
+      </div>
+
+      <div class="subgroup-label">Dias indisponíveis</div>
+      <div class="day-grid">
+        <label class="day"><input type="checkbox" name="dia_ruim" value="seg"><span class="chip">SEG</span></label>
+        <label class="day"><input type="checkbox" name="dia_ruim" value="ter"><span class="chip">TER</span></label>
+        <label class="day"><input type="checkbox" name="dia_ruim" value="qua"><span class="chip">QUA</span></label>
+        <label class="day"><input type="checkbox" name="dia_ruim" value="qui"><span class="chip">QUI</span></label>
+        <label class="day"><input type="checkbox" name="dia_ruim" value="sex"><span class="chip">SEX</span></label>
+        <label class="day"><input type="checkbox" name="dia_ruim" value="sab"><span class="chip">SÁB</span></label>
+        <label class="day"><input type="checkbox" name="dia_ruim" value="dom"><span class="chip">DOM</span></label>
+      </div>
+
+      <div class="field full" style="margin-top:16px;">
+        <label>Algo fixo que deveríamos saber? <span class="hint">Ex: trabalho período integral, tenho filhos pequenos, estágio das 8h às 18h...</span></label>
+        <textarea name="restricoes" placeholder="Opcional, mas ajuda o plano a ser realista"></textarea>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a href="#" class="btn-primary2">Preencher isso depois</a>
+      <button type="submit" class="btn-primary">Continuar</button>
+    </div>
+
+  </form>
+</main>
+
+<script src="scripts/form.js"></script>
+
+</body>
+</html>

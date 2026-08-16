@@ -1,0 +1,51 @@
+/* =====================================================
+   ICONS.CSS — subconjunto do Font Awesome Free 5.15.4
+   usado nos ícones da sidebar (Meu Curso, Planner,
+   Estágio, Financeiro, Primeiro Acesso, etc.)
+
+   Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com
+   License - https://fontawesome.com/license/free
+   (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+
+   Os arquivos de fonte já fazem parte deste projeto em /images
+   (mesmos arquivos usados por styles.fb5ad15fc08ba8648857.css).
+===================================================== */
+@font-face{
+  font-family:"Font Awesome 5 Free";
+  font-style:normal;
+  font-weight:900;
+  font-display:block;
+  src:url(../images/fa-solid-900.1551f4f60c37af51121f.woff2) format("woff2"),
+      url(../images/fa-solid-900.eeccf4f66002c6f2ba24.woff) format("woff"),
+      url(../images/fa-solid-900.be9ee23c0c6390141475.ttf) format("truetype");
+}
+
+.fas{
+  font-family:"Font Awesome 5 Free";
+  font-weight:900;
+  display:inline-block;
+  font-style:normal;
+  font-variant:normal;
+  text-rendering:auto;
+  line-height:1;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.fa-graduation-cap:before{content:"\f19d"}
+.fa-tasks:before{content:"\f0ae"}
+.fa-briefcase:before{content:"\f0b1"}
+.fa-dollar-sign:before{content:"\f155"}
+.fa-user-plus:before{content:"\f234"}
+.fa-chevron-down:before{content:"\f078"}
+.fa-bell:before{content:"\f0f3"}
+.fa-bars:before{content:"\f0c9"}
+.fa-home:before{content:"\f015"}
+.fa-book:before{content:"\f02d"}
+.fa-bullhorn:before{content:"\f0a1"}
+.fa-headset:before{content:"\f590"}
+.fa-user-friends:before{content:"\f500"}
+.fa-trophy:before{content:"\f091"}
+.fa-file-alt:before{content:"\f15c"}
+.fa-clone:before{content:"\f24d"}
+.fa-th:before{content:"\f00a"}
